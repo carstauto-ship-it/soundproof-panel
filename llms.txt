@@ -23,6 +23,10 @@
 - Quote: priced quote within 24 hours of a spec
 - Samples: A4 sample boards available; sample and courier cost charged separately
 
+## Start here
+
+- Acoustic panel manufacturer — plant, MOQ, lead time, how to verify: https://soundproof-panel.com.cn/acoustic-panel-manufacturer/
+
 ## Product families
 
 - Wood slat acoustic panels: 9mm PET felt + 12mm MDF slat, 21mm total, NRC 0.8-0.9
