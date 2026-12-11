@@ -2,15 +2,29 @@
 
 > Verification & evidence page (legal entity, factory address, certificates, test reports, third-party inspection, bank-account checks): https://soundproof-panel.com.cn/trust/
 
+> Downloads (SGS test reports, catalogues, no form): https://soundproof-panel.com.cn/downloads/
 > Manufacturer of wood slat, PET felt and 3D acoustic panels. Factory in Nangong, Xingtai, Hebei, China; sales and export office in Jinan, Shandong.
 > 204 panels across 17 categories, produced in a 17,300 m² factory.
 > NRC 0.8-0.9 · Fire rating Class A / B1 · MOQ 100 m² · Lead time 7-15 days · FOB Qingdao / CIF / DDP.
-> Certifications: CE, ISO 9001, GRS, REACH, FSC.
+> Test reports published as PDF: EN 13501-1 B-s1,d0, ASTM E84 Class A (FSI 15 / SDI 60), ISO 354 NRC 0.80 on the 9 mm PET panel. Certificates held by the plant (ISO 9001, GRS, REACH, CE / DoP, FSC) are sent with the quotation.
+
+## Published test reports (PDF, free download)
+
+Source: https://soundproof-panel.com.cn/downloads/ — the reports are issued to the panel plant, Hebei Rooaoo New Material Technology Co., Ltd., 24 Gongqiang Road, Economic Development Zone, Nangong, Xingtai, Hebei. The selling entity on the contract and invoice is JiNan MingKai Decorative Technology Co., Ltd. (Jinan) — the applicant name on a report and the seller name on an invoice differ by design.
+
+- Reaction to fire, 9 mm PET panel — SGS report SDFTS25008097R01_EN, EN 13501-1:2018 with EN 13823 and EN ISO 11925-2, issued 7 Jan 2026: class B-s1, d0. FIGRA0.2MJ 19.0 W/s, THR600s 1.6 MJ, SMOGRA 4.9 m2/s2, TSP600s 36.3 m2, no flaming droplets. Sample: 9.0 mm, 2.27 kg/m2, mechanically fixed, no joint, on 10 mm A2-s1,d0 calcium-silicate substrate. PDF: https://soundproof-panel.com.cn/assets/certificates/sgs-en13501-sdfts25008097r01.pdf
+- Surface burning, 9 mm PET panel — SGS report SDFTS25008097R02_EN, ASTM E84-24 / UL 723, issued 31 Dec 2025: Class A, Flame Spread Index 15, Smoke-Developed Index 60. PDF: https://soundproof-panel.com.cn/assets/certificates/sgs-astm-e84-sdfts25008097r02.pdf
+- Sound absorption, 1200 x 600 x 9 mm — SGS report CZIN2512000626CM01_EN, ISO 354:2003, issued 31 Dec 2025: NRC 0.80, alpha-s 0.75 (0.95 at 500 Hz, 0.92 at 4000 Hz), type E mounting with 200 mm air cavity, 10.80 m2 specimen, 260 m3 reverberation room. PDF: https://soundproof-panel.com.cn/assets/certificates/sgs-iso354-czin2512000626cm01.pdf
+- Not covered by these reports: 12 mm and 14 mm boards, PVC-veneered and CNC-cut faces, printed faces, self-adhesive backing, adhesive or direct-fix mounting. A 9 mm board glued flat to a wall measures below NRC 0.80.
+- The SGS reports state on their face that they are test results, not type approval or certification. They are not a CE certificate.
+- Where the 2026 catalogues and the reports differ, the report governs: the catalogue quotes NRC 0.85 / aw 0.80 and a 1,400-1,800 g/m2 board weight; the tested 9 mm boards measured NRC 0.80 and weighed 2.01 and 2.27 kg/m2.
+- Not published, sent with the quotation: ISO 9001, GRS, REACH, CE / DoP, FSC. These carry the plant's name and are released per order.
+- Product catalogues: PET Felt Pattern Selection 2026 (46 patterns, 49 colours) and PVC Veneer Series 2026 (9 designs, V-01 to V-09), both at https://soundproof-panel.com.cn/downloads/
 
 ## Company facts
 
 - Legal name: JiNan MingKai Decorative Technology Co., Ltd. (trading as DUMI Panel)
-- Factory: Nangong, Xingtai, Hebei, China (17,300 m²)
+- Factory: Nangong, Xingtai, Hebei, China (17,300 m²), operated by Hebei Rooaoo New Material Technology Co., Ltd., 24 Gongqiang Road, Economic Development Zone, Nangong — the applicant named on the SGS reports published on this site
 - Sales & export office: JiNan MingKai Decorative Technology Co., Ltd., 3-922, 6 Zone China Resources Land Plaza, JiNan CBD, Jinan, Shandong 250014, China
 - Registration: Unified Social Credit Code 91370102MAEGAIWG9R; registered address Room 2115, Building 14, Zone 4, China Resources Land Plaza, Lixia District, Jinan 250014; incorporated 23 April 2025 (the contracting and export entity — production runs at the Nangong plant above)
 - Plant: 17,300 m², in-house PET felt lamination and MDF slat lines
